@@ -245,6 +245,53 @@ a:hover {
   margin: 1.1em 0;
 }
 
+.content .article-figure {
+  margin: 1.8em 0;
+  text-align: center;
+}
+
+.article-figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.article-figure .illustration {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: zoom-in;
+}
+
+.article-figure figcaption {
+  margin: 0.65em auto 0;
+  color: var(--muted);
+  font-size: 0.9em;
+  line-height: 1.6;
+  text-align: start;
+}
+
+.content .article-comparison {
+  width: 100%;
+  margin: 1.5em 0;
+  border-collapse: collapse;
+  font-size: 0.95em;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.article-comparison th,
+.article-comparison td {
+  padding: 0.6em;
+  border: 1px solid var(--line);
+  text-align: start;
+  vertical-align: top;
+}
+
+.article-comparison th {
+  background: var(--paper);
+}
+
 .content code {
   padding: 0.15em 0.35em;
   border-radius: 4px;
